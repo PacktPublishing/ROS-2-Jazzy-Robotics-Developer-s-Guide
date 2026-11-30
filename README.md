@@ -96,7 +96,7 @@ At the end of an exercise, verify one concrete result: a message on the expected
 
 
 <details> 
-  <summary><h2>Get to know Authors</h2></summary>
+  <summary><h2>Get to know the Author</h2></summary>
 
  Mohit Tripathi is an engineer and educator who helps learners turn ROS 2 concepts into working robotic systems. He brings over nine years of real-world experience in embedded systems and IoT, including roles at Maersk and Panasonic. His work spans embedded Linux, edge-to-cloud systems, computer vision, and robotics software. He created the Udemy course “ROS 2 Jazzy: Complete Robotics Developer Course,” guiding learners from fundamentals to hands-on projects. His teaching connects simulation, sensors, navigation, and perception through practical examples. He focuses on explaining not only how to run code, but why it works, how to diagnose failures, and how individual components come together to build complete, reliable robotics applications.
 
