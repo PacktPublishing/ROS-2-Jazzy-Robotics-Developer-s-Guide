@@ -1,6 +1,6 @@
 <h1 align="center">
 ROS 2 Jazzy Robotics Developer's Guide, First Edition</h1>
-<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/ros-2-jazzy-robotics-developers-guide-first-edition/9781808810619"> ROS 2 Jazzy Robotics Developer's Guide, First Edition</a>, published by Packt.
+<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/ros-2-jazzy-robotics-developers-guide-first-edition-9781808810619"> ROS 2 Jazzy Robotics Developer's Guide, First Edition</a>, published by Packt.
 </p>
 
 <h2 align="center">
@@ -97,9 +97,9 @@ To be filled
   <summary><h2>Other Related Books</h2></summary>
 <ul>
 
-  <li><a href="https://www.packtpub.com/en-us/product/ros-2-from-scratch-first-edition/9781835881408">ROS 2 from Scratch, First Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/ros-2-from-scratch-first-edition-9781835881408">ROS 2 from Scratch, First Edition</a></li>
 
-  <li><a href="https://www.packtpub.com/en-us/product/mastering-ros-2-for-robotics-programming-fourth-edition/9781836209010">Mastering ROS 2 for Robotics Programming, Fourth Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/mastering-ros-2-for-robotics-programming-fourth-edition-9781836209010">Mastering ROS 2 for Robotics Programming, Fourth Edition</a></li>
  
 </ul>
 
