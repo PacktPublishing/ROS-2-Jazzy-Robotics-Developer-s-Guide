@@ -10,11 +10,6 @@ Build, simulate, and debug robotics applications with Python, Gazebo, and Nav2
 Mohit Tripathi</p>
 
 <p align="center">
-   <a href="" alt="Discord" title="Learn more on the Discord server"><img width="32px" src="https://cliply.co/wp-content/uploads/2021/08/372108630_DISCORD_LOGO_400.gif"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://packt.link/free-ebook/9781808810619"><img width="32px" alt="Free PDF" title="Free PDF" src="https://cdn-icons-png.flaticon.com/512/4726/4726010.png"/></a>
- &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://packt.link/gbp/9781808810619"><img width="32px" alt="Graphic Bundle" title="Graphic Bundle" src="https://cdn-icons-png.flaticon.com/512/2659/2659360.png"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
    <a href="https://www.amazon.com/ROS-Jazzy-Robotics-Developers-Guide/dp/1808810619?crid=1E4L5JNIOBR12&dib=eyJ2IjoiMSJ9.VIyxN13iZHV9tP7-8PRdtw.5f3YLsjq-mcJghWZuVJeUjPXN50d-XovJ2cxq-r7k5E&dib_tag=se&keywords=9781808810619&qid=1796022900&sprefix=9781808810619%2Caps%2C349&sr=8-1"><img width="32px" alt="Amazon" title="Get your copy" src="https://cdn-icons-png.flaticon.com/512/15466/15466027.png"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
@@ -93,7 +88,7 @@ To be filled
 <details> 
   <summary><h2>Get to know Authors</h2></summary>
 
-_Mohit Tripathi_ Mohit Tripathi is an engineer and educator who helps learners turn ROS 2 concepts into working robotic systems. He brings over nine years of real-world experience in embedded systems and IoT, including roles at Maersk and Panasonic. His work spans embedded Linux, edge-to-cloud systems, computer vision, and robotics software. He created the Udemy course “ROS 2 Jazzy: Complete Robotics Developer Course,” guiding learners from fundamentals to hands-on projects. His teaching connects simulation, sensors, navigation, and perception through practical examples. He focuses on explaining not only how to run code, but why it works, how to diagnose failures, and how individual components come together to build complete, reliable robotics applications.
+ Mohit Tripathi is an engineer and educator who helps learners turn ROS 2 concepts into working robotic systems. He brings over nine years of real-world experience in embedded systems and IoT, including roles at Maersk and Panasonic. His work spans embedded Linux, edge-to-cloud systems, computer vision, and robotics software. He created the Udemy course “ROS 2 Jazzy: Complete Robotics Developer Course,” guiding learners from fundamentals to hands-on projects. His teaching connects simulation, sensors, navigation, and perception through practical examples. He focuses on explaining not only how to run code, but why it works, how to diagnose failures, and how individual components come together to build complete, reliable robotics applications.
 
 
 
@@ -101,6 +96,10 @@ _Mohit Tripathi_ Mohit Tripathi is an engineer and educator who helps learners t
 <details> 
   <summary><h2>Other Related Books</h2></summary>
 <ul>
+
+  <li><a href="https://www.packtpub.com/en-us/product/ros-2-from-scratch-first-edition/9781835881408">ROS 2 from Scratch, First Edition</a></li>
+
+  <li><a href="https://www.packtpub.com/en-us/product/mastering-ros-2-for-robotics-programming-fourth-edition/9781836209010">Mastering ROS 2 for Robotics Programming, Fourth Edition</a></li>
  
 </ul>
 
