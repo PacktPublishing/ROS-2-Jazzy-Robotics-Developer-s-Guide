@@ -78,10 +78,20 @@ By the end of this book, you'll be able to bring together communication, simulat
 </details>
 
 
-<details open> 
-  <summary><h2>Requirements for this book</summary>
-To be filled
-  </details>
+<details open>
+<summary><strong>Requirements for this book</strong></summary>
+
+To get the most out of this book:
+
+- Use a native Ubuntu 24.04 LTS installation with ROS 2 Jazzy for the book's commands. *Chapter 1* takes you through installation and the first workspace build. Have a terminal, a text editor, and a machine that can run Gazebo and RViz2. The simulation, navigation, manipulation, and perception chapters call out their additional dependencies as needed.
+
+- Use the code version and launch file named in each exercise. Build the workspace when instructed and source the intended workspace in each new terminal. Follow the separate Python environment setup in the perception chapter so the vision packages can be installed without disturbing the ROS 2 setup.
+
+If you're new to ROS 2, work through *Chapters 1–5* in order. Start the simulation exercises at *Chapter 6* if you're already comfortable writing and configuring nodes. Work through *Chapters 6 and 7* before the navigation exercise, since mapping and localization depend on the robot model, sensor data, and odometry introduced there.
+
+At the end of an exercise, verify one concrete result: a message on the expected topic, a connected transform, a usable map, or a completed motion plan. If the result differs, note the launch command, topic name, and what you observed. Check the message type, frame, and simulation clock before tuning a parameter. Change one thing and run the same check again.
+
+</details>
     
 
 
