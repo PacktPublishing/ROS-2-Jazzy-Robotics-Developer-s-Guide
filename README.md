@@ -16,7 +16,7 @@ Mohit Tripathi</p>
 </p>
 <details open> 
   <summary><h2>About the book</summary>
-<a href="https://www.packtpub.com/en-us/product/ros-2-jazzy-robotics-developers-guide-first-edition/9781808810619">
+<a href="https://www.packtpub.com/en-us/product/ros-2-jazzy-robotics-developers-guide-first-edition-9781808810619">
 <img src="https://content.packt.com/B42512/cover_image_small.jpg" alt="ROS 2 Jazzy Robotics Developer's Guide, First Edition" height="256px" align="right">
 </a>
 
