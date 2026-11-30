@@ -79,7 +79,7 @@ By the end of this book, you'll be able to bring together communication, simulat
 
 
 <details open>
-<summary>Requirements for this boo</summary>
+<summary><h2>Requirements for this book</summary>
 
 To get the most out of this book:
 
